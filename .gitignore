@@ -1,0 +1,22 @@
+# macOS metadata
+.DS_Store
+
+# Arduino build products
+/build/
+*.elf
+*.bin
+*.hex
+*.eep
+*.map
+*.lst
+*.d
+
+# Arduino CLI cache
+*.ino.arduino_prebuild
+
+# Local secrets (not part of repo)
+secrets.h
+
+# VS Code / IntelliJ configs (if used)
+.vscode/
+.idea/
